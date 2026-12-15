@@ -1,0 +1,153 @@
+{
+  "type": "object",
+  "properties": {
+    "stakeholders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "name",
+          "role",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "event": {
+            "type": "string"
+          },
+          "when": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "event",
+          "when",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "choice": {
+            "type": "string"
+          },
+          "reasoning": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "outcome": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "choice",
+          "reasoning",
+          "outcome",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tools_or_products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "name",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tone_by_paragraph": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "paragraph": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "tone": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "paragraph",
+          "tone",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "stakeholders",
+    "timeline",
+    "decisions",
+    "tools_or_products",
+    "tone_by_paragraph"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narrative data"
+}

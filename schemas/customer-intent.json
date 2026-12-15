@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Customer intent signals",
+  "type": "object",
+  "properties": {
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "review_id": {
+            "type": "string"
+          },
+          "purchase_intent": {
+            "enum": [
+              "high",
+              "medium",
+              "low",
+              "unclear"
+            ]
+          },
+          "intent_evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "likes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "aspect": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+                }
+              },
+              "required": [
+                "aspect",
+                "evidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "dislikes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "aspect": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+                }
+              },
+              "required": [
+                "aspect",
+                "evidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "blockers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "enum": [
+                    "price",
+                    "availability",
+                    "trust",
+                    "shipping",
+                    "compatibility",
+                    "other"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+                }
+              },
+              "required": [
+                "type",
+                "evidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "competitors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 3,
+                  "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+                }
+              },
+              "required": [
+                "name",
+                "evidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "overall_sentiment": {
+            "enum": [
+              "positive",
+              "mixed",
+              "negative",
+              "neutral"
+            ]
+          }
+        },
+        "required": [
+          "review_id",
+          "purchase_intent",
+          "intent_evidence",
+          "likes",
+          "dislikes",
+          "blockers",
+          "competitors",
+          "overall_sentiment"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "reviews"
+  ],
+  "additionalProperties": false
+}

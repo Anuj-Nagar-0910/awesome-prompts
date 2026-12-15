@@ -1,0 +1,3 @@
+(Synthetic abstract written for testing; not a real study.)
+
+Sleep restriction is linked to impaired attention, but the effect of a single short nap is unclear. We asked whether a 20-minute afternoon nap improves reaction time after a night of restricted sleep. In a randomized crossover trial, 48 healthy adults (ages 19-34) slept five hours and then either napped for 20 minutes or rested quietly. Reaction time on a psychomotor vigilance task was 31 ms faster after the nap (95% CI 18-44 ms, p < 0.001). Lapses fell from 9.2 to 5.1 per test. Sleep was tracked with a wearable EEG headband. Participants were young and healthy, so results may not generalize to older adults or shift workers. Effects were measured only for two hours after the nap.

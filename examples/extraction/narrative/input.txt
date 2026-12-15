@@ -1,0 +1,5 @@
+In March our support team at a small online shop was drowning. Maria, the team lead, found that most tickets were the same five questions. She suggested building a help-centre page, but our manager Dev worried it would take weeks.
+
+We decided to try a two-day trial with a simple FAQ in Notion instead of a custom site. Priya wrote the answers while Sam connected the page to the Zendesk widget. I was nervous that customers would ignore it.
+
+By the end of April, tickets about the five questions had dropped by about a third. Dev now asks every team to start with a two-day trial before building anything bigger. I felt relieved and proud.

@@ -1,0 +1,36 @@
+{
+  "stakeholders": [
+    {"name": "Maria", "role": "team lead", "evidence": "Maria, the team lead"},
+    {"name": "Dev", "role": "manager", "evidence": "our manager Dev"},
+    {"name": "Priya", "role": "wrote the FAQ answers", "evidence": "Priya wrote the answers"},
+    {"name": "Sam", "role": "connected the FAQ page to the Zendesk widget", "evidence": "Sam connected the page to the Zendesk widget"}
+  ],
+  "timeline": [
+    {"event": "Support team overwhelmed with tickets", "when": "March", "evidence": "In March our support team at a small online shop was drowning"},
+    {"event": "Team runs a two-day FAQ trial", "when": null, "evidence": "We decided to try a two-day trial"},
+    {"event": "Tickets on the five common questions drop by about a third", "when": "end of April", "evidence": "By the end of April, tickets about the five questions had dropped by about a third"}
+  ],
+  "decisions": [
+    {
+      "choice": "Try a two-day trial with a simple FAQ in Notion instead of building a custom help-centre site",
+      "reasoning": "The manager worried a custom page would take weeks.",
+      "outcome": "Tickets on the five common questions dropped by about a third by the end of April.",
+      "evidence": "We decided to try a two-day trial with a simple FAQ in Notion instead of a custom site"
+    },
+    {
+      "choice": "Ask every team to start with a two-day trial before building anything bigger",
+      "reasoning": null,
+      "outcome": null,
+      "evidence": "Dev now asks every team to start with a two-day trial before building anything bigger"
+    }
+  ],
+  "tools_or_products": [
+    {"name": "Notion", "evidence": "a simple FAQ in Notion"},
+    {"name": "Zendesk widget", "evidence": "the Zendesk widget"}
+  ],
+  "tone_by_paragraph": [
+    {"paragraph": 1, "tone": "overwhelmed", "evidence": "was drowning"},
+    {"paragraph": 2, "tone": "anxious", "evidence": "I was nervous that customers would ignore it"},
+    {"paragraph": 3, "tone": "relieved and proud", "evidence": "I felt relieved and proud"}
+  ]
+}

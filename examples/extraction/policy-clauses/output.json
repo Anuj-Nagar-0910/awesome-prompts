@@ -1,0 +1,44 @@
+{
+  "clauses": [
+    {
+      "title": "4.2 Cancellation",
+      "type": "termination",
+      "conditions": ["Cancellation takes effect at the end of the current billing period"],
+      "exceptions": ["Refunds are given where required by law"],
+      "enforcement": null,
+      "risk_to_reader": "medium",
+      "risk_reason": "No refund for the unused part of a paid period.",
+      "evidence": "no refunds are given for unused time, except where required by law"
+    },
+    {
+      "title": "7.1 Your content",
+      "type": "data_use",
+      "conditions": ["Applies unless the user opts out in Settings > Privacy"],
+      "exceptions": ["Content in shared workspaces cannot be opted out"],
+      "enforcement": null,
+      "risk_to_reader": "high",
+      "risk_reason": "User content may be used to train machine-learning models, and shared workspaces have no opt-out.",
+      "evidence": "We may use your content to improve our services and to train machine-learning models"
+    },
+    {
+      "title": "9.3 Limitation of liability",
+      "type": "liability",
+      "conditions": ["Applies to the maximum extent permitted by law"],
+      "exceptions": [],
+      "enforcement": null,
+      "risk_to_reader": "high",
+      "risk_reason": "Compensation is capped at three months of fees.",
+      "evidence": "Acme's total liability is limited to the fees you paid in the previous three months"
+    },
+    {
+      "title": "11.4 Changes to these terms",
+      "type": "modification",
+      "conditions": ["Changes take effect when a new version is posted"],
+      "exceptions": [],
+      "enforcement": "Continued use after 30 days counts as acceptance.",
+      "risk_to_reader": "medium",
+      "risk_reason": "Terms can change unilaterally; silence is treated as agreement.",
+      "evidence": "Continued use after 30 days counts as acceptance"
+    }
+  ]
+}

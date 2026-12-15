@@ -1,0 +1,42 @@
+{
+  "research_question": {
+    "text": "Does a 20-minute afternoon nap improve reaction time after a night of restricted sleep?",
+    "evidence": "whether a 20-minute afternoon nap improves reaction time after a night of restricted sleep"
+  },
+  "methodology": {
+    "text": "Randomized crossover trial: participants slept five hours, then either napped for 20 minutes or rested quietly; reaction time was measured with a psychomotor vigilance task.",
+    "evidence": "In a randomized crossover trial, 48 healthy adults (ages 19-34) slept five hours and then either napped for 20 minutes or rested quietly"
+  },
+  "sample": {
+    "size": 48,
+    "description": "Healthy adults aged 19-34",
+    "evidence": "48 healthy adults (ages 19-34)"
+  },
+  "key_findings": [
+    {
+      "finding": "Reaction time was faster after the nap.",
+      "numbers": [
+        {"value": 31, "unit": "ms", "meaning": "faster reaction time after the nap"},
+        {"value": 18, "unit": "ms", "meaning": "lower bound of the 95% CI"},
+        {"value": 44, "unit": "ms", "meaning": "upper bound of the 95% CI"}
+      ],
+      "evidence": "Reaction time on a psychomotor vigilance task was 31 ms faster after the nap (95% CI 18-44 ms, p < 0.001)"
+    },
+    {
+      "finding": "Attention lapses per test fell.",
+      "numbers": [
+        {"value": 9.2, "unit": "lapses per test", "meaning": "before"},
+        {"value": 5.1, "unit": "lapses per test", "meaning": "after"}
+      ],
+      "evidence": "Lapses fell from 9.2 to 5.1 per test"
+    }
+  ],
+  "limitations": [
+    {"text": "Young, healthy participants; may not generalize to older adults or shift workers.", "evidence": "Participants were young and healthy, so results may not generalize to older adults or shift workers"},
+    {"text": "Effects were only measured for two hours after the nap.", "evidence": "Effects were measured only for two hours after the nap"}
+  ],
+  "entities": [
+    {"name": "psychomotor vigilance task", "kind": "other"},
+    {"name": "wearable EEG headband", "kind": "device"}
+  ]
+}

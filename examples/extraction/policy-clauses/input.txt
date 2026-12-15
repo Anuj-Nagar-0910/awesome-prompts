@@ -1,0 +1,9 @@
+(Synthetic terms of service for a fictional product, written for testing.)
+
+4.2 Cancellation. You may cancel your subscription at any time. Cancellation takes effect at the end of the current billing period, and no refunds are given for unused time, except where required by law.
+
+7.1 Your content. We may use your content to improve our services and to train machine-learning models unless you opt out in Settings > Privacy. Content in shared workspaces cannot be opted out.
+
+9.3 Limitation of liability. To the maximum extent permitted by law, Acme's total liability is limited to the fees you paid in the previous three months.
+
+11.4 Changes to these terms. We may change these terms at any time by posting a new version. Continued use after 30 days counts as acceptance.

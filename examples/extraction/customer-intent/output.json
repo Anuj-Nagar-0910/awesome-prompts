@@ -1,0 +1,57 @@
+{
+  "reviews": [
+    {
+      "review_id": "R1",
+      "purchase_intent": "medium",
+      "intent_evidence": "I would buy another one if they added a chest strap",
+      "likes": [
+        {"aspect": "zipper pockets", "evidence": "The zipper pockets are great"},
+        {"aspect": "carries a laptop comfortably", "evidence": "it carries my laptop comfortably"},
+        {"aspect": "sturdiness", "evidence": "this feels sturdier"}
+      ],
+      "dislikes": [
+        {"aspect": "thin strap padding", "evidence": "Strap padding is thin"},
+        {"aspect": "shoulder pain on long commutes", "evidence": "after a long commute my shoulders hurt"}
+      ],
+      "blockers": [
+        {"type": "other", "evidence": "if they added a chest strap"}
+      ],
+      "competitors": [
+        {"name": "Trailmate", "evidence": "my old Trailmate pack"}
+      ],
+      "overall_sentiment": "mixed"
+    },
+    {
+      "review_id": "R2",
+      "purchase_intent": "medium",
+      "intent_evidence": "Thinking about getting the Aurora 40L",
+      "likes": [],
+      "dislikes": [],
+      "blockers": [
+        {"type": "price", "evidence": "$129 feels steep"},
+        {"type": "trust", "evidence": "not sure the seller is legit"}
+      ],
+      "competitors": [
+        {"name": "Northwind", "evidence": "the Northwind 35L is $89"}
+      ],
+      "overall_sentiment": "neutral"
+    },
+    {
+      "review_id": "R3",
+      "purchase_intent": "low",
+      "intent_evidence": "Not planning to order again",
+      "likes": [
+        {"aspect": "the bag itself", "evidence": "The bag itself is fine"}
+      ],
+      "dislikes": [
+        {"aspect": "late delivery", "evidence": "Arrived two days late"},
+        {"aspect": "crushed packaging", "evidence": "the box was crushed"}
+      ],
+      "blockers": [
+        {"type": "shipping", "evidence": "Arrived two days late"}
+      ],
+      "competitors": [],
+      "overall_sentiment": "mixed"
+    }
+  ]
+}

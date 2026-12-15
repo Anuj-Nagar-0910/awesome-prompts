@@ -1,10 +1,48 @@
-# ️ Creative Writing Prompts
+# Creative writing prompts
 
-It's fantastic to dive into the realm of creative storytelling! As a prompt designer, I love crafting unique sparks for narratives that haven't been explored.
+Ten speculative-fiction prompts. Numbers 1 to 5 are **quick sparks** (a premise and a task, good for a short story).
+Numbers 6 to 10 are **story worlds** (a full setting, a character, a threat and a list of questions the story must answer, good for a longer piece).
+
+Creative prompts cannot be unit-tested, so they have no verified status. What they have is a structure that tends to give a model something to *do*: a character, a
+mystery and a cost. Status: 📝 Draft for all ten.
+
+## Controls (add any of these to the start of a prompt)
+
+```text
+POV: first person | close third | omniscient
+TENSE: past | present
+LENGTH: 800 words | 1,500 words | 3,000 words
+TONE: wistful | tense | wry | eerie
+CONSTRAINT (optional): no dialogue in the first scene | one sentence of the story must be a map legend | end on a decision, not an answer
+```
+
+## Quality checklist (use it on the result, or paste it after the prompt)
+
+```text
+Before you finish, check your draft:
+- By the end of the second scene, is it clear what the character wants and what it could cost?
+- Does every scene include one concrete sensory detail that only this world could produce?
+- Does the central invention create a rule, and does the story show that rule costing someone something?
+- Does the ending change the character's situation instead of explaining the world?
+- Cut any paragraph that only explains. Rewrite it as something that happens.
+```
+
+| # | Title | Type |
+|---|-------|------|
+| 1 | The Memory Cartographers | Quick spark |
+| 2 | The Constellation Pact | Quick spark |
+| 3 | Through the Reverse Door | Quick spark |
+| 4 | The Archive of Imagined Beings | Quick spark |
+| 5 | The Parcel of Parallel Pasts | Quick spark |
+| 6 | The Chrono-Cartographer's Atlas | Story world |
+| 7 | The Whispering Library of Unmade Dreams | Story world |
+| 8 | The City of Echoing Memories | Story world |
+| 9 | The Gastronome's Curse and the Flavor Thief | Story world |
+| 10 | The Silent Language of Symbiotic Architecture | Story world |
 
 ---
-### **Prompt 1: "The Memory Cartographers"**
 
+## 1. The Memory Cartographers
 > **Prompt:**
 > In a world where memories are physical locations mapped into a vast mental continent, cartographers are specially trained to chart and manipulate memory-terrain. You are an apprentice to the most notorious Memory Cartographer who has vanished without a trace — leaving only a half-drawn memory map and a cryptic note: *“North of the Forgotten, east of Regret, you’ll find the truth I buried.”*
 >
@@ -12,8 +50,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 2: "The Constellation Pact"**
-
+## 2. The Constellation Pact
 > **Prompt:**
 > Every 500 years, constellations descend to Earth to select humans for the *Pact of the Skies* — a celestial contract that grants cosmic power in exchange for fulfilling a star’s final desire. You are chosen by a fading constellation who has one last wish: to rewrite its legend before it disappears forever.
 >
@@ -21,8 +58,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 3: "Through the Reverse Door"**
-
+## 3. Through the Reverse Door
 > **Prompt:**
 > In a quiet antique shop, you discover a door that opens only when you're not looking at it. Stepping through, you enter the **Reverse Realm**, a mirror version of your world where time runs backward, emotions are visible as floating lights, and people speak in memories instead of words.
 >
@@ -30,8 +66,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 4: "The Archive of Imagined Beings"**
-
+## 4. The Archive of Imagined Beings
 > **Prompt:**
 > Deep beneath the Earth lies the **Archive of Imagined Beings** — a sanctuary for every creature ever imagined but never believed in. These beings survive only if someone in the world still imagines them.
 >
@@ -39,8 +74,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 5: "The Parcel of Parallel Pasts"**
-
+## 5. The Parcel of Parallel Pasts
 > **Prompt:**
 > You receive a parcel containing five personal items — none of which you remember owning. Enclosed is a note:
 > *"These belong to versions of you that made different choices. You must return them — or their stories will vanish forever."*
@@ -49,8 +83,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 6: The Chrono-Cartographer's Atlas**
-
+## 6. The Chrono-Cartographer's Atlas
 >**Concept:** A story exploring the implications of maps that don't just show space, but *time* within a physical location.
 >
 >**The Prompt:**
@@ -69,8 +102,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 7: The Whispering Library of Unmade Dreams**
-
+## 7. The Whispering Library of Unmade Dreams
 >**Concept:** A sentient library that collects and manifests the tangible remnants of human dreams that were never pursued.
 >
 >**The Prompt:**
@@ -91,8 +123,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 8: The City of Echoing Memories**
-
+## 8. The City of Echoing Memories
 >**Concept:** A city where the collective memories of its inhabitants, living and dead, physically manifest as atmospheric phenomena, architecture, and even ephemeral beings.
 >
 >**The Prompt:**
@@ -113,8 +144,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 9: The Gastronome's Curse & The Flavor Thief**
-
+## 9. The Gastronome's Curse & The Flavor Thief
 >**Concept:** A world where memories are intrinsically linked to taste, and a rare, debilitating "curse" causes people to lose significant memories, which are then harvested by a shadowy organization.
 >
 >**The Prompt:**
@@ -135,8 +165,7 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 
 ---
 
-### **Prompt 10: The Silent Language of Symbiotic Architecture**
-
+## 10. The Silent Language of Symbiotic Architecture
 >**Concept:** A story set in a city where buildings are living, sentient, and grow in symbiosis with their inhabitants' emotions, communicating through subtle biological shifts and atmospheric changes.
 >
 >**The Prompt:**
@@ -145,12 +174,12 @@ It's fantastic to dive into the realm of creative storytelling! As a prompt desi
 >>
 >>The structures communicate with each other through a silent, organic language of bio-luminescence, subtle vibrations, and the release of atmospheric pheromones, creating a vast, city-wide living network. The inhabitants have largely adapted to this silent dialogue, but only the **'Sensitives'**, a rare few, can truly interpret the deep 'feelings' of the city itself.
 >>
->>Elara (no relation to Prompt 1!), a young Sensitive who works as a 'Building Healer' – subtly guiding distressed structures back to equilibrium – begins to feel a profound and unsettling dissonance spreading from the city's heart, the ancient **Grand Spire**. The Spire, usually a beacon of stability, is emanating a fractured, almost primal scream, accompanied by bizarre, unpredictable atmospheric shifts across the city: sudden localized blizzards, then pockets of sweltering heat, then suffocating pressure, all within minutes. The other Sensitives are baffled, attributing it to a collective anxiety. But Elara suspects something far more sinister: the Grand Spire, the very 'brain' of Arboretum Nova, is either dying, or being **forced into an agonizing change** by an external, hostile influence.
+>>Mirela, a young Sensitive who works as a 'Building Healer' – subtly guiding distressed structures back to equilibrium – begins to feel a profound and unsettling dissonance spreading from the city's heart, the ancient **Grand Spire**. The Spire, usually a beacon of stability, is emanating a fractured, almost primal scream, accompanied by bizarre, unpredictable atmospheric shifts across the city: sudden localized blizzards, then pockets of sweltering heat, then suffocating pressure, all within minutes. The other Sensitives are baffled, attributing it to a collective anxiety. But Mirela suspects something far more sinister: the Grand Spire, the very 'brain' of Arboretum Nova, is either dying, or being **forced into an agonizing change** by an external, hostile influence.
 >>
 >**Your story must explore:**
 >
 >>* **The Symbiotic Architecture:** Describe the aesthetics and mechanics of these living buildings. How do they grow, sustain themselves, and respond to inhabitants? What happens when a building 'dies'?
 >>* **The Silent Language:** How do the Sensitives interpret the buildings' communications? What are the dangers or ethical considerations of manipulating these living structures?
 >>* **The Grand Spire's Distress:** What is causing its agonizing change? Is it a parasitic organism, a technological interference, or a deep-seated philosophical conflict within the city manifesting physically?
->>* **Elara's Unique Sensitivity:** What makes Elara more attuned to this particular distress than other Sensitives? What specific challenges does her heightened empathy pose in solving this mystery?
->>* **The Stakes:** What will happen to Arboretum Nova if the Grand Spire succumbs? Will the city crumble, turn feral, or transform into something unrecognizable? How does Elara's understanding of life and consciousness change through her ordeal?"
+>>* **Mirela's Unique Sensitivity:** What makes Mirela more attuned to this particular distress than other Sensitives? What specific challenges does her heightened empathy pose in solving this mystery?
+>>* **The Stakes:** What will happen to Arboretum Nova if the Grand Spire succumbs? Will the city crumble, turn feral, or transform into something unrecognizable? How does Mirela's understanding of life and consciousness change through her ordeal?"

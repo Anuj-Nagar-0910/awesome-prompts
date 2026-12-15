@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Policy clauses",
+  "type": "object",
+  "properties": {
+    "clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "liability",
+              "termination",
+              "data_use",
+              "payment",
+              "refund",
+              "dispute",
+              "intellectual_property",
+              "modification",
+              "other"
+            ]
+          },
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "exceptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "enforcement": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "risk_to_reader": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "risk_reason": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "title",
+          "type",
+          "conditions",
+          "exceptions",
+          "enforcement",
+          "risk_to_reader",
+          "risk_reason",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "clauses"
+  ],
+  "additionalProperties": false
+}

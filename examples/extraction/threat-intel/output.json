@@ -1,0 +1,28 @@
+{
+  "threat_actors": [
+    {"name": "GreyHeron", "aliases": ["Silent Pelican"], "evidence": "the group tracked as GreyHeron (also known as Silent Pelican)"}
+  ],
+  "attack_vectors": [
+    {"vector": "Phishing email with a macro-enabled spreadsheet attachment", "evidence": "Emails impersonating a freight-forwarding partner carried a macro-enabled attachment named invoice_0311.xlsm"}
+  ],
+  "iocs": [
+    {"type": "file_name", "value": "invoice_0311.xlsm", "evidence": "a macro-enabled attachment named invoice_0311.xlsm"},
+    {"type": "url", "value": "hxxp://update-cdn[.]example[.]net/stage2.bin", "evidence": "downloaded a loader from hxxp://update-cdn[.]example[.]net/stage2.bin"},
+    {"type": "ipv4", "value": "203.0.113.45", "evidence": "connected to 203.0.113.45 over HTTPS for command and control"},
+    {"type": "sha256", "value": "3f2a9c1d5b7e4a8f0c6d2e1b9a7f5c3d8e0b4a6c2d9f1e7a3b5c8d0e2f4a6b19", "evidence": "The SHA-256 of the attachment was 3f2a9c1d5b7e4a8f0c6d2e1b9a7f5c3d8e0b4a6c2d9f1e7a3b5c8d0e2f4a6b19"}
+  ],
+  "affected_assets": [
+    {"asset": "Windows 10 workstations in the dispatch office", "evidence": "Windows 10 workstations in the dispatch office"},
+    {"asset": "one shared file server", "evidence": "one shared file server"}
+  ],
+  "ttps": [
+    {"name": "Scheduled task persistence", "attack_id": "T1053.005", "evidence": "established persistence through a scheduled task (T1053.005)"},
+    {"name": "Credentials from web browsers", "attack_id": "T1555.003", "evidence": "harvested browser credentials (T1555.003)"},
+    {"name": "Phishing with a malicious attachment", "attack_id": null, "evidence": "carried a macro-enabled attachment"}
+  ],
+  "mitigations": [
+    {"action": "Block the domain and IP at the perimeter", "evidence": "block the domain and IP at the perimeter"},
+    {"action": "Disable Office macros from the internet", "evidence": "disable Office macros from the internet"},
+    {"action": "Reset credentials for affected users", "evidence": "reset credentials for affected users"}
+  ]
+}

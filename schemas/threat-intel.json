@@ -1,0 +1,169 @@
+{
+  "type": "object",
+  "properties": {
+    "threat_actors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "name",
+          "aliases",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "attack_vectors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "vector": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "vector",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "iocs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "ipv4",
+              "domain",
+              "url",
+              "sha256",
+              "md5",
+              "email",
+              "file_name"
+            ]
+          },
+          "value": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "type",
+          "value",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "affected_assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "asset": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "asset",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "ttps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "attack_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^T[0-9]{4}(\\.[0-9]{3})?$"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "name",
+          "attack_id",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "mitigations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Verbatim quote from the input that supports this item (max ~25 words)."
+          }
+        },
+        "required": [
+          "action",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "threat_actors",
+    "attack_vectors",
+    "iocs",
+    "affected_assets",
+    "ttps",
+    "mitigations"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Threat intelligence"
+}
